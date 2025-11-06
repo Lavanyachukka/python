@@ -1,0 +1,12 @@
+#Bitwise operators(&,|,^,<<,>>
+print(4&5)
+print(4|5)
+print(4^5)
+print(10>>2)
+print(2<<2)
+print(True&True)
+print(True|False)
+print(True^True)
+print(~True)
+print(True<<2)
+print(False>>2)
